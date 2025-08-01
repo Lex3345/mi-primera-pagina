@@ -1,0 +1,32 @@
+h1{
+    color: red;
+    text-align: center;
+    background-color: yellow;
+}
+td{
+    color:blue;
+    background-color: gray;
+    border-radius: 30px;
+    box-shadow: 5px 5px 5px orangered inset;
+    padding: 10px;
+}
+th{
+    color: greenyellow;
+    background-color: green;
+
+}
+th{
+    color: greenyellow;
+    background-color: green;
+    border-radius: 30px;
+    box-shadow: 5px 5px 5px yellow inset;
+    padding: 10px;
+    font-weight: bold;
+}
+table, tr, td{
+    border: 2px solid aqua;
+}
+
+table{
+    background-color: black;
+}
